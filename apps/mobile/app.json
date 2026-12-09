@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "AI Astro",
+    "slug": "ai-astro",
+    "version": "1.0.0",
+    "orientation": "default",
+    "scheme": "ai-astro",
+    "userInterfaceStyle": "automatic",
+    "android": {
+      "predictiveBackGestureEnabled": false,
+      "package": "com.aiastro.app"
+    },
+    "web": {
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
