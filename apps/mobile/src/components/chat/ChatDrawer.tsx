@@ -375,7 +375,13 @@ export default function ChatDrawer({
             </View>
           )}
           <Pressable
-            onPress={() => { if (onProfilePress) { onProfilePress(); } }}
+            onPress={() => {
+              if (onProfilePress) {
+                onProfilePress();
+              } else {
+                router.push('/profile');
+              }
+            }}
             style={({ pressed, hovered }) => [
               {
                 flex: 1,

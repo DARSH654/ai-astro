@@ -50,6 +50,11 @@ function RootStack({ isDark }: { isDark: boolean }) {
       <Stack.Screen name="index" options={{ headerShown: false }} />
       <Stack.Screen name="new-chat" options={{ headerShown: false, animation: 'slide_from_right' }} />
       <Stack.Screen name="search-chats" options={{ headerShown: false, animation: 'slide_from_right' }} />
+      <Stack.Screen name="profile" options={{ headerShown: false, animation: 'slide_from_right' }} />
+      <Stack.Screen name="privacy-policy" options={{ headerShown: false, animation: 'slide_from_right' }} />
+      <Stack.Screen name="terms-of-service" options={{ headerShown: false, animation: 'slide_from_right' }} />
+      <Stack.Screen name="data-deletion" options={{ headerShown: false, animation: 'slide_from_right' }} />
+      <Stack.Screen name="refund-cancellation" options={{ headerShown: false, animation: 'slide_from_right' }} />
     </Stack>
   );
 }
